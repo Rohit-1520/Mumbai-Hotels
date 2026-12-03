@@ -1,0 +1,20 @@
+{
+    "ref": "HM261203FA8C",
+    "created": "2026-12-03 12:51:55",
+    "status": "request",
+    "hotel": "Uma Residency",
+    "slug": "uma-residency",
+    "room": "Executive Room",
+    "checkin": "2026-12-03",
+    "checkout": "2026-12-04",
+    "nights": 1,
+    "rooms": 1,
+    "guests": 2,
+    "amount": 2600,
+    "name": "Prathamesh Pravin Bhosale",
+    "phone": "9870573079",
+    "email": "websites@ezephyr.in",
+    "notes": "",
+    "razorpay_order_id": "",
+    "razorpay_payment_id": ""
+}
